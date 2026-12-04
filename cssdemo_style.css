@@ -12,17 +12,32 @@
      width: 300px;
      border: 3px solid black;
      padding: 10px;
-     margin: 200px 0px;
+     margin: 200px 100px;
      display: inline-block;
 
  }
- .container1{
-    background-color: rgb(216, 178, 178);
+
+ .container1:hover {
+     background-color: rgb(216, 178, 178);
+     box-shadow: 10px 5px;
+     border-radius: 50px;
  }
- .container2{
-    background-color: rgb(177, 177, 216);
+
+ .container2 {
+     background-color: rgb(177, 177, 216);
+     box-shadow: 10px 5px black;
+
  }
- .container1 p{
-    color: bisque;
+
+ .container1 p {
+     color: rgb(190, 41, 14);
  }
- 
+
+ .container2:hover {
+     background-color: blueviolet;
+     color: blanchedalmond;
+     cursor: grab;
+     border-radius: 50px;
+
+
+ }
